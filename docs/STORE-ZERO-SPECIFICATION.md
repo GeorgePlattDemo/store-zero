@@ -1,5 +1,7 @@
 # Store Zero specification — adopted manufacturing core
 
+The [independent Store specification](STORE-NODE-SPECIFICATION.md) governs future participant requirements. Apply N2–N4 to administration, publication, discovery and profile isolation, N5–N9 to eligibility, charges, exclusions, seller review and fulfillment, and N10–N11 to verification. Keep Zero’s catalog, economics, registered equipment, protocol 2 and historical evidence specific to Zero. They supply no participant defaults. Preserve shared manufacturing constraints. [The coordinated implementation roadmap](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/STB-REVISED-IMPLEMENTATION-PLAN.md) §4 governs implementation evidence.
+
 This is the operative protocol 2 specification. The preceding specification remains available at the [immutable source revision](https://github.com/GeorgePlattDemo/store-zero/blob/f7123a73c1ca60aa7eb180a86a1c365eaffe95db/docs/migration/previous-specification.md). Project 1 is the current end-to-end integration proof. Original sealed artifacts and differential recordings retain their identified provenance.
 
 # 1. Authority and input
