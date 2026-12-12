@@ -1,5 +1,7 @@
 # Store Zero — Complete Technical, Manufacturing and Operational Reference
 
+The [independent Store specification](docs/STORE-NODE-SPECIFICATION.md) governs future participant requirements. Apply N2–N4 to administration, publication, discovery and profile isolation, N5–N9 to eligibility, charges, exclusions, seller review and fulfillment, and N10–N11 to verification. Keep Zero’s catalog, economics, registered equipment, protocol 2 and historical evidence specific to Zero. They supply no participant defaults. Preserve shared manufacturing constraints. [The coordinated implementation roadmap](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/STB-REVISED-IMPLEMENTATION-PLAN.md) §4 governs implementation evidence.
+
 3D Solutions LLC · 12 October 2026
 
 Store Zero connects a customer's defined woodwork to the material and processing a particular yard can supply. The customer changes dimensions, material and identified features in System. System preserves that definition, identifies every required component and feature, and sends one complete manufacturing inquiry. Store evaluates it afresh against its own catalog, available quantities, registered processing model and economics. Its answer supplies selected parents, required operations, modeled occupied time, budgetary total Q, or the reasons the whole job cannot be supported.
