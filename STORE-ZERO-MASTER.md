@@ -493,7 +493,7 @@ Packet verification rejects malformed, altered, foreign or temporally inconsiste
 
 *Authority category: Adopted engineering requirements*
 
-The [manufacturing meaning contract](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md#manufacturing-terminology-source-words-versus-physical-requirements) defines source expressions, substantiated geometry, normalized features, standard-operation defaults, cut planes, holes, routing geometry, references and evidence states. The [Store specification](docs/STORE-ZERO-SPECIFICATION.md#11-required-manufacturing-meaning-and-extension-contract) governs Store acceptance. System master [chapter 8](https://github.com/GeorgePlattDemo/new-system/blob/main/SYSTEM-MASTER.md#86-required-manufacturing-chain-for-every-project) governs the complete transition chain and its [conformance register](https://github.com/GeorgePlattDemo/new-system/blob/main/SYSTEM-MASTER.md#155-manufacturing-contract-conformance-register) records open implementation obligations.
+The [Program manufacturing meaning contract](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md#manufacturing-terminology-source-words-versus-physical-requirements) defines source expressions, substantiated geometry, normalized features, standard-operation defaults, cut planes, holes, routing geometry, references and evidence states upon the activation specified in [Rule 5](AGENTS.md); until then the [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md#manufacturing-terminology-source-words-versus-physical-requirements) controls. The [Store specification](docs/STORE-ZERO-SPECIFICATION.md#11-required-manufacturing-meaning-and-extension-contract) governs Store acceptance. System master [chapter 8](https://github.com/GeorgePlattDemo/new-system/blob/main/SYSTEM-MASTER.md#86-required-manufacturing-chain-for-every-project) governs the complete transition chain and its [conformance register](https://github.com/GeorgePlattDemo/new-system/blob/main/SYSTEM-MASTER.md#155-manufacturing-contract-conformance-register) records open implementation obligations.
 
 An imported term is not a capability declaration. Store receives established component requirements and independently identified coverage; it cannot decide that a plan must have meant the operation it happens to support. Preserve positive dimensions, explicit coordinate/depth/bottom conditions, material constraints, unsupported kinds and unresolved facts. A complete answer requires evaluation of every required feature parameter as well as its identity. Unknown or malformed requirements cannot disappear at translation or admission.
 
@@ -4842,7 +4842,7 @@ The current software implements the simulated envelope, bindings, prerequisites,
 
 *Authority category: Current System Behavior*
 
-The [System commercial explanation](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/commercial-sequence-template.md) owns shared workflow meaning. The executable System/Store gate controls current serialization and prerequisites. Sections 10.1–10.8 explain installed simulated behavior; actual financial, inventory, scheduling, durable custody and physical adapters are future integrations.
+The [System commercial explanation](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/commercial-sequence-template.md) defines the application commercial sequence and source events within the shared vocabulary authority identified by [Rule 5](AGENTS.md). The executable System/Store gate controls current serialization and prerequisites. Sections 10.1–10.8 explain installed simulated behavior; actual financial, inventory, scheduling, durable custody and physical adapters are future integrations.
 
 The original proposal and illustrative envelope are preserved in System Git at `20b01b55f6d1ccdf275285f075bfc2cfe1bdad31`. They are design provenance, not an additional live contract.
 
@@ -5218,11 +5218,11 @@ Historical recordings and original publication identities are separate evidence.
 
 *Authority category: Current System Behavior*
 
-[System](https://github.com/GeorgePlattDemo/new-system) owns the published application and shared meaning. Its current source paths are:
+[System](https://github.com/GeorgePlattDemo/new-system) owns the published application, customer definition and handoff. Shared semantic authority transfers from the [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) to [Program definitions](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) only upon activation under [Rule 5](AGENTS.md). The following are the current shared and System source paths:
 
-| Responsibility | Current System path | Verification |
+| Responsibility | Current source | Verification |
 | --- | --- | --- |
-| Shared meaning | `docs/DEFINITIONS.md` | Contract/document reconciliation |
+| Shared meaning | [Program definitions](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) at activation; until then [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) | Contract/document reconciliation |
 | Store pin | `src/system/store-candidate.ts`, `public/live/stb-store-runtime.json`, `.github/workflows/verify.yml`, `startup.sh` | Exact coordinated pin |
 | Published definitions | `public/live/system-build-current.html`, project child pages | Five-project Chromium and public-wire checks |
 | Translation and transport | `src/system/store/published-wire.ts`, `src/routes/api/store-zero/` | Actual HTTP integration, pin and payload correlation |
@@ -5401,7 +5401,7 @@ Catalog operation declarations do not create callable toolpaths outside the repr
 
 Issued patents/checksums, original D001 manuscript/Word/ZIP/publication identities and original acceptance/migration recordings retain their exact source identities. They establish their recorded claims and provenance. Project 1's operative current review and full evidence are separate regenerating outputs and must describe the current integrated behavior. An older artifact cannot substitute for that proof.
 
-The README is the public entrance; this complete master and the operative specification retain their distinct responsibilities. System owns shared definitions and application custody; Program owns research and adoption decisions. Code changes reconcile all affected operative documents in present tense. Git history records the change chronology.
+The README is the public entrance; this complete master and the operative specification retain their distinct responsibilities. System owns application custody; Program owns research, adoption decisions and shared definitions upon the activation in [Rule 5](AGENTS.md). Until then the System predecessor remains controlling. Code changes reconcile all affected operative documents in present tense. Git history records the change chronology.
 
 ### 15.5 Master completion and navigation checks
 

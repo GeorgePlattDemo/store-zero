@@ -13,7 +13,7 @@ A yard must be able to sign in, select its location, enter its own stock, choose
 
 This specification governs requirements for future enrollment, administration, publication, addressing, service matching and attributed answers. Follow System’s [coordinated implementation roadmap](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/STB-REVISED-IMPLEMENTATION-PLAN.md) §4 for implementation integrity and §5 for assignments. N-C1 through N-C6 are proposed contracts. Approval of a requirement does not approve a wire format or a pilot policy. The source descriptions below identify current behavior. All proposed records, screens, publication authorities and participant routes require separate implementation approval.
 
-Apply System `docs/DEFINITIONS.md` for shared meaning and `docs/commercial-sequence-template.md` for source events. Apply Store `docs/STORE-ZERO-SPECIFICATION.md` §§1–6, 9, 15, 20.2 and 23 for manufacturing and evidence, and `STORE-ZERO-MASTER.md` §§3–6 and 13 for implementation and economics. This is a companion to those documents. It neither replaces the Zero specification nor introduces another evaluator. The service schedule in N9 constrains the Store side of existing System IDs. System retains ownership of customer labels and common meaning.
+Apply [Program definitions](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) for shared meaning after [Rule 5](../AGENTS.md) activation; until then apply the [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md). Apply System `docs/commercial-sequence-template.md` for source events. Apply Store `docs/STORE-ZERO-SPECIFICATION.md` §§1–6, 9, 15, 20.2 and 23 for manufacturing and evidence, and `STORE-ZERO-MASTER.md` §§3–6 and 13 for implementation and economics. This is a companion to those documents. It neither replaces the Zero specification nor introduces another evaluator. The service schedule in N9 constrains the Store side of existing System IDs. System retains ownership of customer-facing labels and the customer definition within the controlling shared vocabulary.
 
 ### N1.1. Non-negotiable distinctions
 
@@ -158,7 +158,7 @@ When two controls express the same request, retain both source references and on
 
 ## N6. Contract N-C4 — request, declaration and match
 
-Use one shared semantic ID for each N9 row. System remains the owner of the customer vocabulary. Store publishes supported IDs, versions and rules. A changed meaning requires a new compatible version or new ID. Never recycle an ID. Validate the published list against the actual System list in conformance tests. No second hand-maintained customer menu.
+Use one shared semantic ID for each N9 row. System remains the owner of customer-facing labels and their interface IDs under the controlling shared vocabulary; changes to shared meaning follow Rule 5. Store publishes supported IDs, versions and rules. A changed meaning requires a new compatible version or new ID. Never recycle an ID. Validate the published list against the actual System list in conformance tests. No second hand-maintained customer menu.
 
 | Source | Proposed field | Validation and return |
 |---|---|---|
