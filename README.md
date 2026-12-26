@@ -68,8 +68,8 @@ The [D-001 envelope](STORE-ZERO-MASTER.md#62-dimensional-parameter-register) and
 
 | Repository                                                             | Contribution                                                                                                        |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| [**Program**](https://github.com/GeorgePlattDemo/3d-solutions-program) | Why a small local manufacturing service might be worth pursuing, and how to test its engineering and business case. |
-| [**System**](https://github.com/GeorgePlattDemo/new-system)            | The customer's project definition, application, shared job meaning, and consequential records.                      |
+| [**Program**](https://github.com/GeorgePlattDemo/3d-solutions-program) | Why a small local manufacturing service might be worth pursuing, how to test its engineering and business case, and the common vocabulary at definitions activation. |
+| [**System**](https://github.com/GeorgePlattDemo/new-system)            | The customer's project definition, application, and consequential records.                      |
 | **Store**                                                              | Its material, capability, modeled work, economics, and answers for that definition.                                 |
 
 The replacement application consumes the exact Store version recorded in System's [`STORE_CANDIDATE`](https://github.com/GeorgePlattDemo/new-system/blob/main/src/system/store-candidate.ts). Publishing a Store document does not move that runtime version.
@@ -87,7 +87,7 @@ The replacement application consumes the exact Store version recorded in System'
 | [Adopted shared manufacturing engine](src/evaluation/engine/store-manufacturing-core.mjs)                                                                   | Store-owned engine for neutral-job SKU selection, handling, modeled machine time and Q; active under protocol 2.                                                                                                           |
 | [Commercial event contract](src/contracts/commercial-sequence.js)                                                                                           | Executable prerequisites, events, evidence identities and custody; the [System-owned design map](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/commercial-sequence-template.md) retains its source context. |
 
-The active request path is [the Store request layer](src/requests/store-request.mjs), which compiles admitted neutral definitions into [the single manufacturing core](src/evaluation/engine/store-manufacturing-core.mjs). Its catalog, operation sequence, modeled time and Q are Store-owned. Commercial events have their own [executable gate](src/contracts/commercial-sequence.js), separate from evaluation; System owns the definition and shared workflow meaning.
+The active request path is [the Store request layer](src/requests/store-request.mjs), which compiles admitted neutral definitions into [the single manufacturing core](src/evaluation/engine/store-manufacturing-core.mjs). Its catalog, operation sequence, modeled time and Q are Store-owned. Commercial events have their own [executable gate](src/contracts/commercial-sequence.js), separate from evaluation; System owns the customer definition and executable workflow; common vocabulary follows the definitions authority below.
 
 Code is in [`src/`](src/), catalog and price sheets in [`data/`](data/), and checks in [`tests/`](tests/) and [`acceptance/`](acceptance/). [`docs/`](docs/) holds the [Store Zero specification](docs/STORE-ZERO-SPECIFICATION.md), the Project 1 trail, and the [issued patents](docs/patents/).
 
@@ -109,7 +109,7 @@ The [Project 1 current digital manufacturing proof](PROJECT-1-CURRENT-DIGITAL-MA
 - [**Store Zero**](STORE-ZERO-MASTER.md) — the reference dealer and its service interface.
 - [**Store Job 001**](STORE-ZERO-MASTER.md#7-complete-project-1-walkthrough) — a modeled Store-side production narrative.
 - [**Store 1**](STORE-ZERO-MASTER.md#4-store-owned-catalog-and-inventory) — the surface for a later real Store implementation.
-- [**System definitions**](https://github.com/GeorgePlattDemo/new-system/blob/main/docs/DEFINITIONS.md) — shared job meaning and local yard vocabulary, owned by the System the working application runs.
+- [**Program definitions**](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) — shared vocabulary after STB-DEFINITIONS-2.0 activation on Program main; until then the [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) remains controlling. Store-local requirements stay in the Store specification and master.
 - [**Candidate machine engineering**](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/SUPERVISED-LABORATORY-CELL-TRIAL.md#build-and-verify-the-dimensional-machine) — the broader development work in Program.
 
 **NO BLOOD ON WOOD.**
