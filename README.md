@@ -68,7 +68,7 @@ The [D-001 envelope](STORE-ZERO-MASTER.md#62-dimensional-parameter-register) and
 
 | Repository                                                             | Contribution                                                                                                        |
 | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| [**Program**](https://github.com/GeorgePlattDemo/3d-solutions-program) | Why a small local manufacturing service might be worth pursuing, how to test its engineering and business case, and the common vocabulary at definitions activation. |
+| [**Program**](https://github.com/GeorgePlattDemo/3d-solutions-program) | Why a small local manufacturing service might be worth pursuing, how to test its engineering and business case, and the common vocabulary since 26 December 2026. |
 | [**System**](https://github.com/GeorgePlattDemo/new-system)            | The customer's project definition, application, and consequential records.                      |
 | **Store**                                                              | Its material, capability, modeled work, economics, and answers for that definition.                                 |
 
@@ -109,7 +109,7 @@ The [Project 1 current digital manufacturing proof](PROJECT-1-CURRENT-DIGITAL-MA
 - [**Store Zero**](STORE-ZERO-MASTER.md) — the reference dealer and its service interface.
 - [**Store Job 001**](STORE-ZERO-MASTER.md#7-complete-project-1-walkthrough) — a modeled Store-side production narrative.
 - [**Store 1**](STORE-ZERO-MASTER.md#4-store-owned-catalog-and-inventory) — the surface for a later real Store implementation.
-- [**Program definitions**](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) — shared vocabulary after STB-DEFINITIONS-2.0 activation on Program main; until then the [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) remains controlling. Store-local requirements stay in the Store specification and master.
+- [**Program definitions**](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/docs/DEFINITIONS.md) — shared vocabulary under STB-DEFINITIONS-2.0 since 26 December 2026. The [System predecessor](https://github.com/GeorgePlattDemo/new-system/blob/d2686cd01a52fa1c14a8cc03eed220e63832a294/docs/DEFINITIONS.md) remains available for historical reference. Store-local requirements stay in the Store specification and master.
 - [**Candidate machine engineering**](https://github.com/GeorgePlattDemo/3d-solutions-program/blob/main/SUPERVISED-LABORATORY-CELL-TRIAL.md#build-and-verify-the-dimensional-machine) — the broader development work in Program.
 
 **NO BLOOD ON WOOD.**
