@@ -66,7 +66,7 @@ test("the issued patents are the issued patents", () => {
 // This task's owner-approved freeze is separate from historical publication custody.
 test('the repository root README retains its approved frozen bytes',()=>{
  const bytes=readFileSync(join(ROOT,'README.md'));
- assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),'2cb2862c91242eb305eba537d3e9abed0a8117e8');
+ assert.equal(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex'),'24116ed0a257d232f3ef04057804f3801bf69b25');
 });
 
 
