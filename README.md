@@ -56,14 +56,16 @@ The respective registers contain the actual operation limits and constraints. Th
 
 ## Ecosystem map
 
+G0 establishes the deterministic reference. G1 extends it to the owner and independent yard. G2 examines the network and the yard's business case. These are evidence increments, not physical-readiness levels.
+
 | Repository | Responsibility |
 | --- | --- |
-| [Program](https://github.com/GeorgePlattDemo/3d-solutions-program) | Research, shared definitions and the economic case. |
-| G0 · [System](https://github.com/GeorgePlattDemo/new-system) | Customer definition and decisions. |
-| G0 · [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | Reference material, manufacturing and price evaluation. |
-| G1 / G2 · [User-1](https://github.com/GeorgePlattDemo/user-1) | The persistent owner-controlled record and selected disclosure. |
-| G1 · [Store One](https://github.com/GeorgePlattDemo/store-one) | Independent supplier answers under local rules. |
-| G2 · [Store Two](https://github.com/GeorgePlattDemo/Store-2) | Professional yard fulfillment and the business case. |
+| [Program](https://github.com/GeorgePlattDemo/3d-solutions-program) | Establish the research questions, shared definitions and contracts. |
+| G0 · [System](https://github.com/GeorgePlattDemo/new-system) | Turn customer choices into a confirmed definition. |
+| G0 · [Store Zero](https://github.com/GeorgePlattDemo/store-zero) | Evaluate stock and operations, return a price and virtually replay the work. |
+| G1 / G2 · [User-1](https://github.com/GeorgePlattDemo/user-1) | Keep the home record and disclose only the selected work. |
+| G1 · [Store One](https://github.com/GeorgePlattDemo/store-one) | Answer independently under the yard's own terms. |
+| G2 · [Store Two](https://github.com/GeorgePlattDemo/Store-2) | Compare professional yard offers and examine the fulfillment business case. |
 
 System consumes the exact [inspected Store revision](https://github.com/GeorgePlattDemo/new-system/blob/main/src/system/store-candidate.ts); publishing documentation does not move that runtime pin.
 
@@ -89,7 +91,7 @@ The next engineering frontier is to reproduce the digital results in wood throug
 
 Store Zero uses reference inventory, budgetary prices and modeled machine times. No commercial transaction or physical machine release is established.
 
-What would your yard answer? [Inspect the complete specimen](PROJECT-1-CURRENT-DIGITAL-MANUFACTURING-PROOF.md) and consider its requirements against your own yard's material and capabilities.
+[Inspect the complete specimen](PROJECT-1-CURRENT-DIGITAL-MANUFACTURING-PROOF.md) and consider its requirements against your own yard's material and capabilities.
 
 NO BLOOD ON WOOD.
 
